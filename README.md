@@ -1,9 +1,11 @@
 ## Hi! I'm Ted Sá :)
 
-<p>💻 Junior Software Engineer</p>
-<p>📖 Studying Database Administration at Nova Scotia Community College & Information Systems at UNA</p>
-<p>🎥 I stream some projects on my Twitch Channel: https://www.twitch.tv/unnotedme</p>
-<p>🌱 I'm currently learning React, Kotlin and Data Engineering</p>
+<p>💻 Software Developer | Data & AI Enthusiast</p>
+<p>📖 Database Administration | NSCC</p>
+<p>🌱 Current exploring: AI/LLMs, Data Engineering, React, and Automation</p>
+<p>💡 Interests: Open Data · Accessibility · Inclusive Technology · Data Visualization</p>
+
+<p>📍 Prince Edward Island, Canada 🇨🇦 | Originally from Brazil 🇧🇷</p>
 
 <div align="center">
   <a href="https://github.com/unnotedme">
